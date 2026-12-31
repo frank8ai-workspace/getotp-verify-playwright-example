@@ -20,7 +20,7 @@ jobs:
 
       - name: Run AER Verify
         continue-on-error: true
-        uses: frank8ai/aer-verify-action@v0
+        uses: frank8ai/aer-verify-action@39f5fd4baca39be8c03484d713948960a88f52f3 # v0.2.6
         with:
           contract-path: .aer/acceptance/health-contract.yml
           evidence-path: artifacts/aer/acceptance-evidence.json
